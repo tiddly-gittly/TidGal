@@ -1,9 +1,14 @@
 packages:
   - '.'
 
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - dprint
-  - esbuild
-  - svelte-preprocess
+allowBuilds:
+  '@parcel/watcher': true
+  dprint: true
+  esbuild: true
+  svelte-preprocess: true
+  unrs-resolver: true
+overrides:
+  '@pixi/mesh-extras': 6.5.10
 
+publicHoistPattern:
+  - '*eslint*'
